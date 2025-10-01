@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Pão Quentinho</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #d2691e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f4a460;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .produto {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #d2691e;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        form button {
+            padding: 10px 20px;
+            background-color: #d2691e;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #a0522d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Padaria Pão Quentinho</h1>
+        <p>O melhor pão da cidade, sempre fresquinho!</p>
+    </header>
+
+    <nav>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="container">
+        <section id="produtos">
+            <h2>Nossos Produtos</h2>
+
+            <div class="produto">
+                <h3>Pão Francês</h3>
+                <p>Quentinho, crocante e feito com ingredientes de qualidade.</p>
+                <p><strong>R$ 0,80 a unidade</strong></p>
+            </div>
+
+            <div class="produto">
+                <h3>Bolo de Chocolate</h3>
+                <p>Delicioso e fofinho, perfeito para o café da tarde.</p>
+                <p><strong>R$ 25,00</strong></p>
+            </div>
+
+            <div class="produto">
+                <h3>Sonho com Doce de Leite</h3>
+                <p>Clássico recheado com doce de leite artesanal.</p>
+                <p><strong>R$ 5,00</strong></p>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Fale Conosco</h2>
+            <form>
+                <label>Nome:</label>
+                <input type="text" name="nome" required>
+
+                <label>Email:</label>
+                <input type="email" name="email" required>
+
+                <label>Mensagem:</label>
+                <textarea name="mensagem" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Padaria Pão Quentinho - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
